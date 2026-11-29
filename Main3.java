@@ -158,7 +158,7 @@ class Order{
 //     }
 // }
 
-class Student{
+class Student{ //  Student class
     String name;
     int id;
 
