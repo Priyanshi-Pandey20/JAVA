@@ -178,7 +178,7 @@ class Student{ //  Student class
         return id;
     }
 
-    void display(){
+    void display(){ // display 
         System.out.println(id + " " + name);
     }
 
