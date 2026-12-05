@@ -105,7 +105,7 @@ class Address{
 //     }
 // }
 
-class Product{
+class Product{ // product class
     String name;
 
     Product(String name){
