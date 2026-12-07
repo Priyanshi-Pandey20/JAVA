@@ -79,7 +79,7 @@ class Parent{
     String name;
 }
 
-class Child extends Parent{
+class Child extends Parent{ // parent class
    String name;
     Child(String name){
         this.name = name;
