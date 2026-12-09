@@ -58,7 +58,7 @@ class Personality implements Person,Human{
     }
 }
 
-interface Flyable{
+interface Flyable{ // flyable 
     void fly();
 }
 
