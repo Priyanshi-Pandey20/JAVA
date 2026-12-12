@@ -45,7 +45,7 @@ interface Person{
 interface Human{
     void print();
 }
-class Personality implements Person,Human{
+class Personality implements Person,Human{ // personality 
     @Override
 
    public void display(){
