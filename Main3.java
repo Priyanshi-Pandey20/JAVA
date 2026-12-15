@@ -3,7 +3,7 @@ import java.util.*;
 abstract class Payment{
    abstract void pay();
 }
-class UPIPayment extends Payment{
+class UPIPayment extends Payment{ // payment 
     @Override
     public void pay(){
         System.out.println("UPI Payment....");
