@@ -10,7 +10,7 @@ class UPIPayment extends Payment{ // payment
     }
 }
 
-class Cash extends Payment{
+class Cash extends Payment{ // payment
     @Override
     public void pay(){
         System.out.println("Cash Payment....");
