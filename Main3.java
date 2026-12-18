@@ -17,7 +17,7 @@ class Cash extends Payment{ // payment
     }
 }
 
-abstract class BankAccount{
+abstract class BankAccount{ // bank acccount 
      int balance;
      abstract void withdrawal(int amount);
 }
