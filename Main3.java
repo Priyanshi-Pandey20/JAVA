@@ -22,7 +22,7 @@ abstract class BankAccount{ // bank acccount
      abstract void withdrawal(int amount);
 }
 
-class Saving extends BankAccount{
+class Saving extends BankAccount{ // BankAccount
     @Override
 
     void withdrawal(int amount){
